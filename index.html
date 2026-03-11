@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beach Dollars</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            font-family: 'Courier New', monospace;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #70E16F;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .version {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .version h2 {
+            color: #E31A22;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .version img {
+            width: 100%;
+            border: 1px solid #444;
+            margin-bottom: 15px;
+        }
+
+        .version p {
+            color: #aaa;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .original {
+            grid-column: 1 / -1;
+            text-align: center;
+        }
+
+        .original img {
+            max-width: 600px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🏖️💵 Beach Dollars</h1>
+
+    <div class="version original">
+        <h2>Original</h2>
+        <img src="photo_tg_414798121_1773263296398.jpg" alt="Original">
+    </div>
+
+    <div class="grid">
+        <div class="version">
+            <h2>Version 1: Full Reimagining</h2>
+            <img src="beach_dollars.png" alt="Beach Dollars v1">
+            <p>Text-to-image transformation. Beautiful but changed subjects significantly. Stained glass became beach windows.</p>
+        </div>
+
+        <div class="version">
+            <h2>Version 2: Beach Background</h2>
+            <img src="beach_dollars_strong.png" alt="Beach Dollars v2">
+            <p>Img2img with higher strength (0.75). Best compromise — beach background while preserving faces.</p>
+        </div>
+
+        <div class="version">
+            <h2>Version 3: Alternative</h2>
+            <img src="complete.png" alt="Beach Dollars v3">
+            <p>Another beach transformation (strength 0.78). Similar result, different seed.</p>
+        </div>
+    </div>
+
+    <div style="margin-top: 60px; padding: 30px; background: #1a1a1a; border: 1px solid #E31A22; border-radius: 8px;">
+        <h2 style="color: #E31A22; margin-bottom: 20px;">Note on Flying Dollars</h2>
+        <p style="color: #aaa; line-height: 1.8;">
+            The flying dollar bills didn't render with img2img. Stable Diffusion transforms the whole scene rather than compositing specific elements. 
+            To add flying dollars, would need manual compositing with PIL/Pillow, ControlNet for precise object placement, or a different model.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
