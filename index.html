@@ -83,32 +83,37 @@
         <img src="photo_tg_414798121_1773263296398.jpg" alt="Original">
     </div>
 
+    <div class="version" style="grid-column: 1 / -1; margin-bottom: 40px; background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); border: 2px solid #70E16F;">
+        <h2 style="color: #70E16F; font-size: 32px;">✓ FINAL: InstantID (Face-Preserving)</h2>
+        <img src="instantid_beach_dollars.png" alt="InstantID Beach Dollars">
+        <p style="font-size: 18px; color: #fff;">
+            <strong>InstantID model</strong> — preserves your actual faces while generating beach + flying dollar bills.
+            Beach paradise, money raining down, faces intact.
+        </p>
+    </div>
+
+    <div style="margin: 40px 0; padding: 20px; background: #2a2a2a; border-left: 4px solid #666; border-radius: 4px;">
+        <h3 style="color: #aaa; font-size: 18px; margin-bottom: 20px;">Earlier Attempts (img2img)</h3>
+    </div>
+
     <div class="grid">
         <div class="version">
-            <h2>Version 1: Full Reimagining</h2>
+            <h2>Attempt 1: Full Reimagining</h2>
             <img src="beach_dollars.png" alt="Beach Dollars v1">
             <p>Text-to-image transformation. Beautiful but changed subjects significantly. Stained glass became beach windows.</p>
         </div>
 
         <div class="version">
-            <h2>Version 2: Beach Background</h2>
+            <h2>Attempt 2: Beach Background</h2>
             <img src="beach_dollars_strong.png" alt="Beach Dollars v2">
-            <p>Img2img with higher strength (0.75). Best compromise — beach background while preserving faces.</p>
+            <p>Img2img with higher strength (0.75). Got the beach but no flying dollars, faces partially preserved.</p>
         </div>
 
         <div class="version">
-            <h2>Version 3: Alternative</h2>
+            <h2>Attempt 3: Alternative</h2>
             <img src="complete.png" alt="Beach Dollars v3">
-            <p>Another beach transformation (strength 0.78). Similar result, different seed.</p>
+            <p>Another beach transformation (strength 0.78). Similar result, different seed. Still no dollars.</p>
         </div>
-    </div>
-
-    <div style="margin-top: 60px; padding: 30px; background: #1a1a1a; border: 1px solid #E31A22; border-radius: 8px;">
-        <h2 style="color: #E31A22; margin-bottom: 20px;">Note on Flying Dollars</h2>
-        <p style="color: #aaa; line-height: 1.8;">
-            The flying dollar bills didn't render with img2img. Stable Diffusion transforms the whole scene rather than compositing specific elements. 
-            To add flying dollars, would need manual compositing with PIL/Pillow, ControlNet for precise object placement, or a different model.
-        </p>
     </div>
 </div>
 
